@@ -1,0 +1,16 @@
+{
+  "pipeline_version": "week3-partB-v1",
+  "generated_at_utc": "2026-12-15T12:05:23.511980+00:00",
+  "records": [
+    {
+      "source_id": "S01",
+      "source_file": "student_handbook_demo.pdf",
+      "source_sha256": "3dc6270e4a2d072afe07502c27c0bb71a2305bf2e020f01cc86fe96d7950ec5e",
+      "prepared_output": "data/processed/prepared_text.jsonl",
+      "prepared_sha256": "ef2dec7671249ce2b056aba5cf9756bf50bd4b497b1593a75e716c5ca7126a62",
+      "processing_method": "paragraph-aware-char-500",
+      "source_origin": "Lecturer-provided synthetic practice dataset",
+      "provenance_limitations": "No external factual verification; PDF page provenance not retained; redistribution rights not confirmed"
+    }
+  ]
+}
