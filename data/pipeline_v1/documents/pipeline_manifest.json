@@ -1,0 +1,18 @@
+{
+  "limitations": [
+    "synthetic practice data",
+    "PDF page provenance not preserved",
+    "source redistribution rights not established"
+  ],
+  "pipeline_mode": "batch ETL",
+  "pipeline_version": "week3-partC-v1",
+  "preparation": {
+    "chunk_size_characters": 500,
+    "method": "paragraph-aware"
+  },
+  "prepared_output": "data/pipeline_v1/documents/prepared_text.jsonl",
+  "prepared_sha256": "8d2c4ca86bd017cbe027b6339f74c803b0550ba148ee9628a82fa7cc1abe3af3",
+  "records": 1,
+  "source_file": "student_handbook_demo.pdf",
+  "source_sha256": "3dc6270e4a2d072afe07502c27c0bb71a2305bf2e020f01cc86fe96d7950ec5e"
+}
