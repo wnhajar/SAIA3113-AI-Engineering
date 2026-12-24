@@ -1,0 +1,1237 @@
+chunk_id,document_id,source,page,rule,decision,char_count,preview
+P001-C00001,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,367,"Retrieval-Augmented Generation for
+ Knowledge-Intensive NLP Tasks
+
+Patrick Lewis†‡, Ethan Perez?,
+
+A"
+P001-C00002,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,500,"Large pre-trained language models have been shown to store factual knowledge
+ in their parameters, a"
+P001-C00003,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,500,"ned models with a differentiable access mechanism to explicit non-
+ parametric memory can overcome t"
+P001-C00004,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,500,"tor index of Wikipedia, accessed with
+ a pre-trained neural retriever. We compare two RAG formulatio"
+P001-C00005,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,157,"uage generation tasks,
+ we ﬁnd that RAG models generate more speciﬁc, diverse and factual language t"
+P001-C00006,P001,lewis_2020_rag.pdf,1,R5_short_chunk_warning,REVIEW,14,1 Introduction
+P001-C00006,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,14,1 Introduction
+P001-C00007,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,500,"Pre-trained neural language models have been shown to learn a substantial amount of in-depth knowl-
+"
+P001-C00008,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,369,"th non-parametric (i.e., retrieval-based) memories [20, 26, 48] can address some of these
+issues bec"
+P001-C00009,P001,lewis_2020_rag.pdf,1,R5_short_chunk_warning,REVIEW,91,"34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada."
+P001-C00009,P001,lewis_2020_rag.pdf,1,R9_unassigned_section,LIMITATION,91,"34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada."
+P001-C00010,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,500,"Define ""middle eaU""(x) The middle eaU inclXdeV
+ End-to-End Backprop through T and¬pθ Whe W\mpanic ca"
+P001-C00011,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,113,"nWXU\inWo 3 ZoUk
+ JeRSaUd\ QXeVWiRQ VecWionV: ""InfeUno"",
+ GeQeUaWiRQ: ""PXUgaWoUio"" &
+ AQVZeU QXeU\ """
+P001-C00012,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,404,"QXeVWiRQ GeQeUaWiRQ
+
+Figure 1: Overview of our approach. We combine a pre-trained retriever (Query E"
+P001-C00013,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,500,"but have only explored open-domain extractive question answering. Here, we bring hybrid parametric
+a"
+P001-C00014,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,499,"ory is a dense vector index of Wikipedia, accessed with a pre-trained neural
+retriever. We combine t"
+P001-C00015,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,500,"(assuming the same document is responsible for all tokens) or a per-token
+basis (where different doc"
+P001-C00016,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,500,"ry layers [30]. In contrast, we explore a setting where both
+parametric and non-parametric memory co"
+P001-C00017,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,499," an external knowledge source. Our RAG models achieve state-of-the-art results
+on open Natural Quest"
+P001-C00018,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,350," generate responses that are more factual, speciﬁc, and
+diverse than a BART baseline. For FEVER [56]"
+P001-C00019,P001,lewis_2020_rag.pdf,2,R5_short_chunk_warning,REVIEW,9,2 Methods
+P001-C00019,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,9,2 Methods
+P001-C00020,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,500,"We explore RAG models, which use the input sequence x to retrieve text documents z and use them
+as a"
+P001-C00021,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,171,"] and can be found at https://github.com/huggingface/transformers/blob/master/
+examples/rag/. An int"
+P001-C00022,P001,lewis_2020_rag.pdf,2,R5_short_chunk_warning,REVIEW,1,2
+P001-C00022,P001,lewis_2020_rag.pdf,2,R6_page_number_fragment,QUARANTINE,1,2
+P001-C00022,P001,lewis_2020_rag.pdf,2,R9_unassigned_section,LIMITATION,1,2
+P001-C00023,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,499,"by ✓that generates a current token based on a context of the previous i −1 tokens y1:i−1, the origin"
+P001-C00024,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,198,"predict each target token based
+on a different document. In the following, we formally introduce bot"
+P001-C00025,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,454,"2.1 Models
+
+RAG-Sequence Model The RAG-Sequence model uses the same retrieved document to generate
+t"
+P001-C00026,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,499,"N
+ pRAG-Sequence(y|x) ⇡ p⌘(z|x)p✓(y|x, z) = p⌘(z|x) p✓(yi|x, z, y1:i−1)
+ i z2top-k(p(·|x))X z2top-k("
+P001-C00027,P001,lewis_2020_rag.pdf,3,R5_short_chunk_warning,REVIEW,93,"marginalizing, and repeating the process with the following output token, Formally, we deﬁne:"
+P001-C00027,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,93,"marginalizing, and repeating the process with the following output token, Formally, we deﬁne:"
+P001-C00028,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,265,"N
+ pRAG-Token(y|x) ⇡ p⌘(z|x)p✓(yi|x, zi, y1:i−1) Y i z2top-k(p(·|x))X
+Finally, we note that RAG can "
+P001-C00029,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,500,"2.2 Retriever: DPR
+The retrieval component p⌘(z|x) is based on DPR [26]. DPR follows a bi-encoder ar"
+P001-C00030,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,341," can be approximately solved in sub-linear time [23]. We use
+a pre-trained bi-encoder from DPR to in"
+P001-C00031,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,500,"2.3 Generator: BART
+The generator component p✓(yi|x, z, y1:i−1) could be modelled using any encoder-"
+P001-C00032,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,101,"sized T5
+models [32]. We refer to the BART generator parameters ✓as the parametric memory henceforth"
+P001-C00033,P001,lewis_2020_rag.pdf,3,R9_unassigned_section,LIMITATION,211,"2.4 Training
+
+We jointly train the retriever and generator components without any direct supervision"
+P001-C00034,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,460,"minimize the negative marginal log-likelihood of each target, j −log p(yj|xj) using stochasticgradie"
+P001-C00035,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,499,"2.5 Decoding
+At test time, RAG-Sequence and RAG-Token require different ways to approximate arg maxy"
+P001-C00036,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,500,"it with a single beam search. Instead, we run beam search for
+each document z, scoring each hypothes"
+P001-C00037,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,417,"oding procedure as “Thorough Decoding.” For longer
+output sequences, |Y | can become large, requirin"
+P001-C00038,P001,lewis_2020_rag.pdf,4,R5_short_chunk_warning,REVIEW,13,3 Experiments
+P001-C00038,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,13,3 Experiments
+P001-C00039,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,500,"We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use
+a s"
+P001-C00040,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,233,"ld approximation for fast retrieval [37]. During training, we retrieve the top
+k documents for each "
+P001-C00041,P001,lewis_2020_rag.pdf,4,R5_short_chunk_warning,REVIEW,34,3.1 Open-domain Question Answering
+P001-C00041,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,34,3.1 Open-domain Question Answering
+P001-C00042,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,500,"Open-domain question answering (QA) is an important real-world application and common testbed
+for kn"
+P001-C00043,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,499," which, like RAG, generate answers, but which do not exploit retrieval, instead
+relying purely on pa"
+P001-C00044,P001,lewis_2020_rag.pdf,4,R5_short_chunk_warning,REVIEW,39, also evaluate on the TQA Wiki test set.
+P001-C00044,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,39, also evaluate on the TQA Wiki test set.
+P001-C00045,P001,lewis_2020_rag.pdf,4,R5_short_chunk_warning,REVIEW,34,3.2 Abstractive Question Answering
+P001-C00045,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,34,3.2 Abstractive Question Answering
+P001-C00046,P001,lewis_2020_rag.pdf,4,R9_unassigned_section,LIMITATION,479,"RAG models can go beyond simple extractive QA and answer questions with free-form, abstractive
+text "
+P001-C00047,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,475,"MSMARCO as an open-domain abstractive QA task. MSMARCO has some questions that cannot be
+answered in"
+P001-C00048,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,500,"To evaluate RAG’s generation abilities in a non-QA setting, we study open-domain question gen-
+erati"
+P001-C00049,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,499," this international sports competition twice.” As Jeopardy questions are precise,
+factual statements"
+P001-C00050,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,499," for
+matching entities and has higher correlation with human judgment for question generation than
+s"
+P001-C00051,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,174,"ted questions, one from BART and one from RAG. They are then asked to pick one of four
+options—quues"
+P001-C00052,P001,lewis_2020_rag.pdf,5,R5_short_chunk_warning,REVIEW,20,3.4 Fact Veriﬁcation
+P001-C00052,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,20,3.4 Fact Veriﬁcation
+P001-C00053,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,500,"FEVER [56] requires classifying whether a natural language claim is supported or refuted by
+Wikipedi"
+P001-C00054,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,500,"odels’ ability to handle classiﬁcation rather than generation. We map FEVER
+class labels (supports, "
+P001-C00055,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,181,"tandard 3-way classiﬁcation task (supports/refutes/not enough info) and the 2-way
+(supports/refutes)"
+P001-C00056,P001,lewis_2020_rag.pdf,5,R5_short_chunk_warning,REVIEW,45,"4 Results
+
+4.1 Open-domain Question Answering"
+P001-C00056,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,45,"4 Results
+
+4.1 Open-domain Question Answering"
+P001-C00057,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,500,"Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA
+tasks, "
+P001-C00058,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,500,"lized using DPR’s retriever, which uses retrieval supervision on Natural Questions
+and TriviaQA. RAG"
+P001-C00059,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,151,"n the answer verbatim can still contribute towards
+a correct answer being generated, which is not po"
+P001-C00060,P001,lewis_2020_rag.pdf,5,R5_short_chunk_warning,REVIEW,1,5
+P001-C00060,P001,lewis_2020_rag.pdf,5,R6_page_number_fragment,QUARANTINE,1,5
+P001-C00060,P001,lewis_2020_rag.pdf,5,R9_unassigned_section,LIMITATION,1,5
+P001-C00061,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,363,"Table 1: Open-Domain QA Test Scores. For TQA, Table 2: Generation and classiﬁcation Test Scores.
+lef"
+P001-C00062,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,443,"Model NQ TQA WQ CT
+ Model Jeopardy MSMARCO FVR3 FVR2
+ Closed T5-11B [52] 34.5 - /50.1 37.4 - B-1 QB-"
+P001-C00063,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,283,"to more effective marginalization over documents. Furthermore, RAG can generate correct answers
+even"
+P001-C00064,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,500,"As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu
+points and 2.6 R"
+P001-C00065,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,189," we ﬁnd that RAG models hallucinate less and generate factually
+correct text more often than BART. L"
+P001-C00066,P001,lewis_2020_rag.pdf,6,R5_short_chunk_warning,REVIEW,32,4.3 Jeopardy Question Generation
+P001-C00066,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,32,4.3 Jeopardy Question Generation
+P001-C00067,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,500,"Table 2 shows that RAG-Token performs better than RAG-Sequence on Jeopardy question generation,
+with"
+P001-C00068,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,500,"of-the-art generation model. Evaluators also ﬁnd RAG generations to
+be more speciﬁc by a large margi"
+P001-C00069,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,499,"or when “A Farewell to Arms” is
+generated. Intriguingly, after the ﬁrst token of each book is genera"
+P001-C00070,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,492,"by this author of ""The Sun
+Also Rises"" indicating the title ""The Sun Also Rises"" is stored in BART’s"
+P001-C00071,P001,lewis_2020_rag.pdf,6,R9_unassigned_section,LIMITATION,316,"4.4 Fact Veriﬁcation
+
+Table 2 shows our results on FEVER. For 3-way classiﬁcation, RAG scores are wi"
+P001-C00072,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,500,"Document 1: his works are considered classics of American Doc 1
+ literature ... His wartime experien"
+P001-C00073,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,186,"ay"" for Jeopardy generation with 5 retrieved documents. The posterior for document 1 is high
+when ge"
+P001-C00074,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,193,"Table 3: Examples from generation tasks. RAG models generate more speciﬁc and factually accurate
+res"
+P001-C00075,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,500,"Task Input Model Generation
+ BART ?The middle ear is the part of the ear between the middle ear and "
+P001-C00076,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,488,"e has the largest number of counties in the U.S.
+ Jeopardy Washington RAG-T It’s the only U.S. state"
+P001-C00077,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,500,"For 2-way classiﬁcation, we compare against Thorne and Vlachos [57], who train RoBERTa [35]
+to class"
+P001-C00078,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,182,"d evidence annotations. We ﬁnd that the top retrieved document is from a gold article
+in 71% of case"
+P001-C00079,P001,lewis_2020_rag.pdf,7,R5_short_chunk_warning,REVIEW,22,4.5 Additional Results
+P001-C00079,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,22,4.5 Additional Results
+P001-C00080,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,500,"Generation Diversity Section 4.3 shows that RAG models are more factual and speciﬁc than
+BART for Je"
+P001-C00081,P001,lewis_2020_rag.pdf,7,R5_short_chunk_warning,REVIEW,7,coding.
+P001-C00081,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,7,coding.
+P001-C00082,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,500,"Retrieval Ablations A key feature of RAG is learning to retrieve relevant information for the task.
+"
+P001-C00083,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,270,"how the results. For FEVER, BM25 performs best, perhaps since FEVER claims are heavily
+entity-centri"
+P001-C00084,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,499,"Index hot-swapping An advantage of non-parametric memory models like RAG is that knowledge
+can be ea"
+P001-C00085,P001,lewis_2020_rag.pdf,7,R5_short_chunk_warning,REVIEW,78,and use a template “Who is {position}?” (e.g. “Who is the President of Peru?”)
+P001-C00085,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,78,and use a template “Who is {position}?” (e.g. “Who is the President of Peru?”)
+P001-C00086,P001,lewis_2020_rag.pdf,7,R5_short_chunk_warning,REVIEW,1,7
+P001-C00086,P001,lewis_2020_rag.pdf,7,R6_page_number_fragment,QUARANTINE,1,7
+P001-C00086,P001,lewis_2020_rag.pdf,7,R9_unassigned_section,LIMITATION,1,7
+P001-C00087,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,475,"Table 4: Human assessments for the Jeopardy Table 5: Ratio of distinct to total tri-grams for
+Questi"
+P001-C00088,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,463,"Model NQ TQA WQ CT Jeopardy-QGen MSMarco FVR-3 FVR-2
+ Exact Match B-1 QB-1 R-L B-1 Label Accuracy
+ R"
+P001-C00089,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,384,"to query our NQ RAG model with each index. RAG answers 70% correctly using the 2016 index for
+2016 w"
+P001-C00090,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,499,"Effect of Retrieving more documents Models are trained with either 5 or 10 retrieved latent
+document"
+P001-C00091,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,162,"3 (right) shows that retrieving more documents leads to higher Rouge-L for
+RAG-Token at the expense "
+P001-C00092,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,494,"44 K 80
+ 43 @ score 56
+ 70
+ R-L 54 RAG-TokMatch 42 Recall RAG-Tok B-1
+ 52 RAG-Seq R-L Rouge-L 41 RAG"
+P001-C00093,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,500,"Single-Task Retrieval Prior work has shown that retrieval improves performance across a variety of
+N"
+P001-C00094,P001,lewis_2020_rag.pdf,8,R5_short_chunk_warning,REVIEW,86,al-based architecture is capable of achieving strong performance across several tasks.
+P001-C00094,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,86,al-based architecture is capable of achieving strong performance across several tasks.
+P001-C00095,P001,lewis_2020_rag.pdf,8,R5_short_chunk_warning,REVIEW,1,8
+P001-C00095,P001,lewis_2020_rag.pdf,8,R6_page_number_fragment,QUARANTINE,1,8
+P001-C00095,P001,lewis_2020_rag.pdf,8,R9_unassigned_section,LIMITATION,1,8
+P001-C00096,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,500,"General-Purpose Architectures for NLP Prior work on general-purpose architectures for NLP
+tasks has "
+P001-C00097,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,371,"provement, BART [32] and T5 [51, 52] propose a single, pre-trained encoder-decoder
+model that levera"
+P001-C00098,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,500,"Learned Retrieval There is signiﬁcant work on learning to retrieve documents in information
+retrieva"
+P001-C00099,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,160,"eve strong performance on a single task, while we show that a single retrieval-based architecture
+ca"
+P001-C00100,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,499,"Memory-based Architectures Our document index can be seen as a large external memory for
+neural netw"
+P001-C00101,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,277,"is that it is comprised of raw text rather distributed representations, which makes the memory
+both "
+P001-C00102,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,499,"Retrieve-and-Edit approaches Our method shares some similarities with retrieve-and-edit style
+approa"
+P001-C00103,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,238,"pieces of retrieved content, as well as learning latent retrieval, and retrieving evidence documents"
+P001-C00104,P001,lewis_2020_rag.pdf,9,R5_short_chunk_warning,REVIEW,12,6 Discussion
+P001-C00104,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,12,6 Discussion
+P001-C00105,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,500,"In this work, we presented hybrid generation models with access to parametric and non-parametric
+mem"
+P001-C00106,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,411,"g any retraining. In future work, it may be fruitful to investigate if the two components
+can be joi"
+P001-C00107,P001,lewis_2020_rag.pdf,9,R5_short_chunk_warning,REVIEW,1,9
+P001-C00107,P001,lewis_2020_rag.pdf,9,R6_page_number_fragment,QUARANTINE,1,9
+P001-C00107,P001,lewis_2020_rag.pdf,9,R9_unassigned_section,LIMITATION,1,9
+P001-C00108,P001,lewis_2020_rag.pdf,10,R5_short_chunk_warning,REVIEW,14,Broader Impact
+P001-C00108,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,14,Broader Impact
+P001-C00109,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,500,"This work offers several positive societal beneﬁts over previous work: the fact that it is more
+stro"
+P001-C00110,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,499," at their jobs.
+With these advantages also come potential downsides: Wikipedia, or any potential ext"
+P001-C00111,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,253,"am/phishing
+content [54]. Advanced language models may also lead to the automation of various jobs i"
+P001-C00112,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,465,"Acknowledgments
+
+The authors would like to thank the reviewers for their thoughtful and constructive"
+P001-C00113,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,392,"References
+ [1] Payal Bajaj, Daniel Campos, Nick Craswell, Li Deng, Jianfeng Gao, Xiaodong Liu, Rang"
+P001-C00114,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,500,"[2] Petr Baudiš and Jan Šediv`y. Modeling of the question answering task in the yodaqa system. In
+ I"
+P001-C00115,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,500,"sing, pages 1533–1544, Seattle, Washington, USA, October 2013.
+ Association for Computational Lingui"
+P001-C00116,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,469,". In Proceedings of the 55th Annual Meeting of the Association for
+ Computational Linguistics (Volum"
+P001-C00117,P001,lewis_2020_rag.pdf,10,R5_short_chunk_warning,REVIEW,2,10
+P001-C00117,P001,lewis_2020_rag.pdf,10,R6_page_number_fragment,QUARANTINE,2,10
+P001-C00117,P001,lewis_2020_rag.pdf,10,R9_unassigned_section,LIMITATION,2,10
+P001-C00118,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,455,"55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),
+ pages"
+P001-C00119,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,500,"[8] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. BERT: Pre-training of
+ Deep Bi"
+P001-C00120,P001,lewis_2020_rag.pdf,11,R5_short_chunk_warning,REVIEW,8,19-1423.
+P001-C00120,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,8,19-1423.
+P001-C00121,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,267,"[9] Emily Dinan, Stephen Roller, Kurt Shuster, Angela Fan, Michael Auli, and Jason Weston. Wiz-
+ ard"
+P001-C00122,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,261,"[10] Matthew Dunn, Levent Sagun, Mike Higgins, V. Ugur Guney, Volkan Cirik, and Kyunghyun
+ Cho. Sear"
+P001-C00123,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,372,"[11] Angela Fan, Mike Lewis, and Yann Dauphin. Hierarchical neural story generation. In Proceed-
+ in"
+P001-C00124,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,388,"[12] Angela Fan, Yacine Jernite, Ethan Perez, David Grangier, Jason Weston, and Michael Auli. ELI5:
+"
+P001-C00125,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,414,"[13] Angela Fan, Claire Gardent, Chloe Braud, and Antoine Bordes. Augmenting transformers
+ with KNN-"
+P001-C00126,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,500,"[15] Marjan Ghazvininejad, Chris Brockett, Ming-Wei Chang, Bill Dolan, Jianfeng Gao, Wen
+ tau Yih, a"
+P001-C00127,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,234,"[17] Jiatao Gu, Yong Wang, Kyunghyun Cho, and Victor O.K. Li. Search engine guided neural
+ machine t"
+P001-C00128,P001,lewis_2020_rag.pdf,11,R9_unassigned_section,LIMITATION,382,"[18] Jiatao Gu, Yong Wang, Kyunghyun Cho, and Victor O.K. Li. Search engine guided neural
+ machine t"
+P001-C00129,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"[19] Kelvin Guu, Tatsunori B. Hashimoto, Yonatan Oren, and Percy Liang. Generating sentences by
+ edi"
+P001-C00130,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"to, Kelvin Guu, Yonatan Oren, and Percy S Liang. A
+ retrieve-and-edit framework for predicting struc"
+P001-C00131,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,499," and effective retrieve-
+ edit-rerank text generation. In Proceedings of the 58th Annual Meeting of "
+P001-C00132,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"] Mandar Joshi, Eunsol Choi, Daniel Weld, and Luke Zettlemoyer. TriviaQA: A Large Scale
+ Distantly S"
+P001-C00133,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"tterns with stack-
+ augmented recurrent nets. In Proceedings of the 28th International Conference on"
+P001-C00134,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"nt
+ arXiv:2004.04906, 2020. URL https://arxiv.org/abs/2004.04906.
+[27] Urvashi Khandelwal, Omer Levy"
+P001-C00135,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,500,"g Representations,
+ ICLR 2015, San Diego, CA, USA, May 7-9, 2015, Conference Track Proceedings, 2015"
+P001-C00136,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,499," Transactions of the Association of Computational Lin-
+ guistics, 2019. URL https://tomkwiat.users.x"
+P001-C00137,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,103,"sociates, Inc., 2019. URL http:
+ //papers.nips.cc/paper/9061-large-memory-layers-with-product-keys.p"
+P001-C00138,P001,lewis_2020_rag.pdf,12,R5_short_chunk_warning,REVIEW,2,12
+P001-C00138,P001,lewis_2020_rag.pdf,12,R6_page_number_fragment,QUARANTINE,2,12
+P001-C00138,P001,lewis_2020_rag.pdf,12,R9_unassigned_section,LIMITATION,2,12
+P001-C00139,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,386,"[31] Kenton Lee, Ming-Wei Chang, and Kristina Toutanova. Latent retrieval for weakly supervised
+ ope"
+P001-C00140,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,330,"[32] Mike Lewis, Yinhan Liu, Naman Goyal, Marjan Ghazvininejad, Abdelrahman Mohamed,
+ Omer Levy, Ves"
+P001-C00141,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,467,"[33] Jiwei Li, Michel Galley, Chris Brockett, Jianfeng Gao, and Bill Dolan. A diversity-promoting
+ o"
+P001-C00142,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,214,"[34] Margaret Li, Jason Weston, and Stephen Roller. Acute-eval: Improved dialogue evaluation
+ with o"
+P001-C00143,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,404,"[35] Hairong Liu, Mingbo Ma, Liang Huang, Hao Xiong, and Zhongjun He. Robust neural machine
+ transla"
+P001-C00144,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,276,"[36] Peter J. Liu*, Mohammad Saleh*, Etienne Pot, Ben Goodrich, Ryan Sepassi, Lukasz Kaiser,
+ and No"
+P001-C00145,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,436,"[37] Yury A. Malkov and D. A. Yashunin. Efﬁcient and robust approximate nearest neighbor search
+ usi"
+P001-C00146,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,293,"[39] Luca Massarelli, Fabio Petroni, Aleksandra Piktus, Myle Ott, Tim Rocktäschel, Vassilis
+ Plachou"
+P001-C00147,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,268,"[40] Paulius Micikevicius, Sharan Narang, Jonah Alben, Gregory Diamos, Erich Elsen, David Garcia,
+ B"
+P001-C00148,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,424,"[41] Nikita Moghe, Siddhartha Arora, Suman Banerjee, and Mitesh M. Khapra. Towards exploit-
+ ing bac"
+P001-C00149,P001,lewis_2020_rag.pdf,13,R9_unassigned_section,LIMITATION,383,"[42] Preksha Nema and Mitesh M. Khapra. Towards a better metric for evaluating question generation
+ "
+P001-C00150,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,499,"[43] Tri Nguyen, Mir Rosenberg, Xia Song, Jianfeng Gao, Saurabh Tiwary, Rangan Majumder,
+ and Li Den"
+P001-C00151,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"volume 1773 of CEUR Workshop
+ Proceedings. CEUR-WS.org, 2016. URL http://ceur-ws.org/Vol-1773/CoCoNI"
+P001-C00152,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"rican Chapter of the Association for Computational
+ Linguistics (Demonstrations), pages 48–53, Minne"
+P001-C00153,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"essing and the 9th
+ International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pa"
+P001-C00154,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"ge Processing and the 9th International
+ Joint Conference on Natural Language Processing (EMNLP-IJCN"
+P001-C00155,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"n, 2020. URL https://openreview.net/forum?
+ id=025X0zPfn.
+[49] Alec Radford, Karthik Narasimhan, Tim"
+P001-C00156,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"v.cloudfront.net/better-language-models/language_
+ models_are_unsupervised_multitask_learners.pdf.
+["
+P001-C00157,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,500,"rXiv e-prints, 2020. URL https://arxiv.org/abs/
+ 2002.08910.
+[53] Stephen Robertson and Hugo Zaragoz"
+P001-C00158,P001,lewis_2020_rag.pdf,14,R5_short_chunk_warning,REVIEW,14,"8.09203, 2019."
+P001-C00158,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,14,"8.09203, 2019."
+P001-C00159,P001,lewis_2020_rag.pdf,14,R5_short_chunk_warning,REVIEW,2,14
+P001-C00159,P001,lewis_2020_rag.pdf,14,R6_page_number_fragment,QUARANTINE,2,14
+P001-C00159,P001,lewis_2020_rag.pdf,14,R9_unassigned_section,LIMITATION,2,14
+P001-C00160,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,353,"[55] Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus. End-to-end memory net-
+ works"
+P001-C00161,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,491,"[56] James Thorne, Andreas Vlachos, Christos Christodoulopoulos, and Arpit Mittal. FEVER: a
+ large-s"
+P001-C00162,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,236,"[57] James H. Thorne and Andreas Vlachos. Avoiding catastrophic forgetting in mitigating model
+ bias"
+P001-C00163,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,435,"[58] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez,
+ Ł ukas"
+P001-C00164,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,306,"[59] Ashwin Vijayakumar, Michael Cogswell, Ramprasaath Selvaraju, Qing Sun, Stefan Lee, David
+ Crand"
+P001-C00165,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,456,"[60] Alex Wang, Amanpreet Singh, Julian Michael, Felix Hill, Omer Levy, and Samuel Bowman.
+ GLUE: A "
+P001-C00166,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,467,"[61] Alex Wang, Yada Pruksachatkun, Nikita Nangia, Amanpreet Singh, Julian Michael, Felix
+ Hill, Ome"
+P001-C00167,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,500,"[62] Shuohang Wang, Mo Yu, Xiaoxiao Guo, Zhiguo Wang, Tim Klinger, Wei Zhang, Shiyu Chang,
+ Gerry Te"
+P001-C00168,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,162,"I-18), New Orleans, Louisiana, USA, February 2-7,
+ 2018, pages 5981–5988. AAAI Press, 2018. URL http"
+P001-C00169,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,284,"[63] Shuohang Wang, Mo Yu, Jing Jiang, Wei Zhang, Xiaoxiao Guo, Shiyu Chang, Zhiguo Wang,
+ Tim Kling"
+P001-C00170,P001,lewis_2020_rag.pdf,15,R9_unassigned_section,LIMITATION,476,"[64] Jason Weston, Sumit Chopra, and Antoine Bordes. Memory networks. In Yoshua Bengio
+ and Yann LeC"
+P001-C00171,P001,lewis_2020_rag.pdf,16,R9_unassigned_section,LIMITATION,225,"International Workshop on Search-Oriented Conversational AI, pages 87–92, Brussels, Belgium,
+ Octobe"
+P001-C00172,P001,lewis_2020_rag.pdf,16,R9_unassigned_section,LIMITATION,438,"[66] Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony
+ Moi, Pier"
+P001-C00173,P001,lewis_2020_rag.pdf,16,R9_unassigned_section,LIMITATION,481,"[67] Shiyue Zhang and Mohit Bansal. Addressing semantic drift in question generation for semi-
+ supe"
+P001-C00174,P001,lewis_2020_rag.pdf,16,R9_unassigned_section,LIMITATION,228,"[68] Wanjun Zhong, Jingjing Xu, Duyu Tang, Zenan Xu, Nan Duan, Ming Zhou, Jiahai Wang, and
+ Jian Yin"
+P002-C00001,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,301,"A Dataset of Information-Seeking Questions
+ and Answers Anchored in Research Papers
+
+Pradeep Dasigi♣"
+P002-C00002,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"Abstract TitleQuasar:andDatasetsAbstractfor Question Answering by Question and Answer
+ Search and Re"
+P002-C00003,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"etTheof relevantdataset comesdocuments.with aHencerankedthe
+ answer those questions can make consump"
+P002-C00004,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"culty of the task arising from complex 16.4% & 32.1% for Quasar-S and -T respectively.
+ reasoning ab"
+P002-C00005,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"tionthe question,text,aasetcontextof candidatedocumentsolutions,relevantandto question.fraction ofFo"
+P002-C00006,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,499," ques- scoredquestion.pseudodocuments relevant to the Reading Accuracy.
+ tion is written by an NLP p"
+P002-C00007,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"h can be spread
+ practitioners who also provide supporting ev-
+ across multiple paragraphs. In this "
+P002-C00008,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"ese “context documents.”
+ when answering them from entire papers, moti-
+ vating further research in "
+P002-C00009,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,499," seek information ought to be designed with up to the title and abstract of a particular paper,
+an a"
+P002-C00010,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,500,"hine reading datasets (e.g., Kwiatkowski et al., datasets, because (i) abstracts provide rich prompt"
+P002-C00011,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,211,"ine code, and other
+setting where the questions are not anchored in any information about the projec"
+P002-C00012,P002,dasigi_2021_qasper.pdf,1,R9_unassigned_section,LIMITATION,226,"Proceedings of the 2021 Conference of the North American Chapter of the
+ Association for Computation"
+P002-C00013,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"tions by their target readers that require supporting pers, to (i) those from arXiv with an associat"
+P002-C00014,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,498,"
+we need to retrieve information from paragraphs in our research network; broader domain collection
+"
+P002-C00015,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"set of NLP practitioners. Each paper has and macros) to convert LaTeX markup to full text
+an average"
+P002-C00016,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"s evidence required for answering the ques- Semantic Scholar.5 The result of this process was
+tions."
+P002-C00017,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,499,"ing and question-answering
+just abstracts. phases. For both tasks we recruited graduate stu-
+ To qua"
+P002-C00018,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"best model performance lags behind based on experience). We paid them on a per-hour
+humans by 27 F1 "
+P002-C00019,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,499,"iment with ora- ally interested in the paper they are reading, we pro-
+cles that answer questions fr"
+P002-C00020,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"for constructing the “computer vision”) or speciﬁc (e.g., “question an-
+dataset. We began with a set"
+P002-C00021,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,500,"s given titles and abstracts, main speciﬁcations (e.g., “medical”, “wikipedia”).
+and another for obt"
+P002-C00022,P002,dasigi_2021_qasper.pdf,2,R9_unassigned_section,LIMITATION,244," open-access pa- 4We chose those either tagged with the cs.CL arXiv cate-
+ gory or published with an"
+P002-C00023,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,500,"write any number of questions they had about the work on the task. In cases where the workers mis-
+p"
+P002-C00024,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,499," they already were with the paper for which
+ Table 1 provides representative examples from
+they aske"
+P002-C00025,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,499," that are anchored
+Answers Annotators were randomly assigned pa-
+ in the context of the papers. To a"
+P002-C00026,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,499," is written about (speciﬁc).
+these, annotators were were asked to:
+ Table 1 shows that most of the q"
+P002-C00027,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,500,"xed schema would not be able to handle the long
+ the answer to the question. This could be tail of p"
+P002-C00028,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,500,"t of abstractive spans is
+ only in ﬁgures or tables. When multiple para-
+ 15.6 words.
+ graphs could "
+P002-C00029,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,500,"so provide a
+ questions with text-only evidence, 55.5% of the
+ concise answer to the question. Annot"
+P002-C00030,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,500,"ome-
+ thing speciﬁc. The last question in Table 4 is one
+Annotators were allowed to skip any questio"
+P002-C00031,P002,dasigi_2021_qasper.pdf,3,R9_unassigned_section,LIMITATION,424," (Ning et al., 2020). each evidence paragraph to its containing top-level8
+Workers who scored well w"
+P002-C00032,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,188,"Question Type % Paper(s)
+
+What datasets do they use? General 33.3% 1; 2; 3
+ What other political eve"
+P002-C00033,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,500,"What ﬁve dialogue attributes were Model; Conﬁdence; Continuity; Query- Extractive 51.8% 1705.00571
+ "
+P002-C00034,P002,dasigi_2021_qasper.pdf,4,R5_short_chunk_warning,REVIEW,76,"an layer?
+ What language are the captions in? N/A Unanswer. 10.2% 1909.09070"
+P002-C00034,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,76,"an layer?
+ What language are the captions in? N/A Unanswer. 10.2% 1909.09070"
+P002-C00035,P002,dasigi_2021_qasper.pdf,4,R5_short_chunk_warning,REVIEW,30,Question Evidence Type % Paper
+P002-C00035,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,30,Question Evidence Type % Paper
+P002-C00036,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,500,What new tasks do they use to show To test the transferability of our learned Meta- Text 81.6% 1802.
+P002-C00037,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,196,"t to Table 1 Table/Figure 11.6% 2002.05829
+ ﬁne-tune some model according to
+ benchmarking framework"
+P002-C00038,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,309,"Table 1: Examples of questions (top), answers (middle), and evidence (bottom) sampled from QASPER. %"
+P002-C00039,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,500,"section, and perform some section name normal- selecting evidence.
+ization. We ﬁnd that among the fr"
+P002-C00040,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,499," in the
+ per question). We found that 207 (75.8%) of thepaper was more or less uniform.
+ answers wer"
+P002-C00041,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,500,"valuation metrics,
+we compute some measures of agreement between and a model addressing QASPER tasks"
+P002-C00042,P002,dasigi_2021_qasper.pdf,4,R9_unassigned_section,LIMITATION,329,"nswerable,
+the same information both in tables and text, and and output a predicted answer, that is "
+P002-C00043,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"uated based on the correctness of the predicted in Section 3, this is a lower bound on human per-
+an"
+P002-C00044,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"y task is to predict the evidence expert researchers, and it is likely that an expert
+required for t"
+P002-C00045,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"n metrics As an automatic proxy for We base our model on pretrained Transformer
+the measure of corre"
+P002-C00046,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"ions with multiple ref- long input documents. First, QASPER includes a va-
+erence answers, we comput"
+P002-C00047,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"sen by the system against the port all these answer types. We address this by
+reference evidence, co"
+P002-C00048,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,", so that each paper appears in former model where the encoder reads the question
+ and the document "
+P002-C00049,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,499," so we need a Transformer model that
+questions in validation and test sets have multiple can process"
+P002-C00050,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,500,"imate length of 16K tokens, we can encode 99% of the
+an upper bound on model performance given our p"
+P002-C00051,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,499,"ng over multiple references, we consider a subset
+of the test set containing questions with at least"
+P002-C00052,P002,dasigi_2021_qasper.pdf,5,R9_unassigned_section,LIMITATION,254,"then based
+ on the type uses a different head to predict the corresponding
+Answer-F1, and 71.6 Evide"
+P002-C00053,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,500,"of Longformer. This allows each token to attend them to estimated lower bounds on human perfor-
+to o"
+P002-C00054,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,499,"ion). LED has a similar architecture to were a prediction, and evaluate it against the rest
+BART (Le"
+P002-C00055,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,500,"from 1K tokens in the original BART from text in the paper, ignoring those that require
+model). In p"
+P002-C00056,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,500,"ning Detailsmodel, which uses BART-base weights.
+ We train all models using the Adam opti-
+Input and"
+P002-C00057,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,499,"r the output, all answer manual hyperparameter search on a subset of the
+types are encoded as single"
+P002-C00058,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,499,"Evidence extraction To support extracting evi-
+ of 2, which we used for all reported experimental
+de"
+P002-C00059,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,500,"direct information ﬂow across the para-
+ 30–60 minutes per epoch.
+graphs. We then train LED using bo"
+P002-C00060,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,499," a cross-entropy loss func-
+ on the different answer types. The table also com-
+tion with binary 0 o"
+P002-C00061,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,500,"n the batch, which we found to be crucial for the
+ improves. Speciﬁcally, as we observe in row 5 en-"
+P002-C00062,P002,dasigi_2021_qasper.pdf,6,R9_unassigned_section,LIMITATION,226,"erve that using the
+We evaluate model performance on question an- 11We trained an LED-large model as"
+P002-C00063,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,108,"Extractive Abstractive Yes/No Unanswerable Overall
+ Input
+ Dev. Test Dev. Test Dev. Test Dev. Test D"
+P002-C00064,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,419,"Q only 4.60 5.91 6.06 7.38 69.05 66.36 58.43 66.67 17.81 22.48
+ Q+Abstract 6.69 7.97 7.50 8.25 69.05"
+P002-C00065,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,298,"Table 2: LED-base and lower-bound human performance on answering questions in QASPER, measured in An"
+P002-C00066,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,500,"evidence prediction as a multi-task scaffolding ob- Evidence F1
+ Model
+jective helps, improving the "
+P002-C00067,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,149,"here still remains a large
+ Table 3: Model and lower-bound human performance
+gap to human performanc"
+P002-C00068,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,288,"Varying amounts of training Figure 2 shows
+the learning curve that measures the validation
+Answer-F1"
+P002-C00069,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,500,"Answer prediction from gold evidence To bet-
+ter isolate the question answering (as opposed to
+evide"
+P002-C00070,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,500,"antly Error analysis To gain insight into the model’s
+better in the oracle setting. We did not use t"
+P002-C00071,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,499," important. are actually correct. Examining gold answers of
+These experiments show that (1) the huma"
+P002-C00072,P002,dasigi_2021_qasper.pdf,7,R9_unassigned_section,LIMITATION,307,"tion; shorter than gold counterparts, on average). Focus-
+and (3) research into making large pretrai"
+P002-C00073,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"Answer F1 questions are not grounded in any contexts, and
+ Model
+ Span Abstractive Overall the assoc"
+P002-C00074,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"g lets the readers ask detailed questions
+answering questions given gold evidence. We do not that ar"
+P002-C00075,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"ain-Speciﬁc Information-seeking QA
+Information-Verifying QA A large body
+ Some work has been done on"
+P002-C00076,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"nowledge or understanding capabilities
+ BioAsq benchmarks (Balikas et al., 2013; Nentidis
+of machine"
+P002-C00077,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"19), DROP
+ from BioAsq in that questions are grounded in a
+(Dua et al., 2019), QUOREF (Dasigi et al."
+P002-C00078,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,499,"omain, while most prior work using
+structured knowledge resources, like DrugBank.
+ academic research"
+P002-C00079,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"respec-
+in machine comprehension, they include biases in
+ tively. Finally, QASPER poses a challengin"
+P002-C00080,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"g paradigm where the writer 2019; Ahmad et al., 2020). These tasks are similar
+of questions is genui"
+P002-C00081,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,500,"al Ques-
+ questions asked as follow-up to titles and abstracts,
+tions (Kwiatkowski et al., 2019), Ty"
+P002-C00082,P002,dasigi_2021_qasper.pdf,8,R5_short_chunk_warning,REVIEW,46,"te questions grounded in those snippets.
+ 4606"
+P002-C00082,P002,dasigi_2021_qasper.pdf,8,R9_unassigned_section,LIMITATION,46,"te questions grounded in those snippets.
+ 4606"
+P002-C00083,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,174,"Error % Example question Gold Predicted
+
+Incorrectly
+predicts “dividing documents into chunks
+ 34.5%"
+P002-C00084,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,500,"What other scenarios can the bias “sentiment analysis, other identity
+Lacks GRU
+ mitigation methods "
+P002-C00085,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,500,"? to run in parallel is 4
+ meta-discourse features”
+ and the context
+ window is 10
+ “the inferred em"
+P002-C00086,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,499," of the bias
+ assigning speciﬁc weights for every
+ pattern? pattern on the dataset
+ sample
+ “ter, bl"
+P002-C00087,P002,dasigi_2021_qasper.pdf,9,R5_short_chunk_warning,REVIEW,10,eir texts.
+P002-C00087,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,10,eir texts.
+P002-C00088,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,323,"“Rouge-1, Rouge-2 and
+Lacks What are the performance metrics? Rouge scores
+ Rouge-4 recall”
+speciﬁci"
+P002-C00089,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,324,Table 5: Error analysis of our best model (LED from row 5 from Table 2) on 55 test examples with low
+P002-C00090,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,289,"results show plenty of room for improvement when systems built on QASPER would not be expected
+compa"
+P002-C00091,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,500,"Ethical Considerations We have determined the amount we paid the
+ annotators to be well-above the mi"
+P002-C00092,P002,dasigi_2021_qasper.pdf,9,R9_unassigned_section,LIMITATION,322,"ion without
+wall, which was used in the S2ORC (Lo et al., their permission except for payment purpos"
+P002-C00093,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"References of the North American Chapter of the Association
+ for Computational Linguistics: Human La"
+P002-C00094,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"ua, Yizhong Wang, Pradeep Dasigi, Gabriel
+ putational Linguistics.
+ Stanovsky, Sameer Singh, and Mat"
+P002-C00095,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"nternational Conference
+ guistics: Human Language Technologies, Volume 1 on Learning Representations"
+P002-C00096,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,448,"ﬁcations. Project deliv- Tushar Khot, and Pradeep Dasigi. 2020. IIRC: A
+ erable D, 4. dataset of inc"
+P002-C00097,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,400,"Daniel Fernando Campos, T. Nguyen, M. Rosenberg,
+ Kelvin Guu, Kenton Lee, Zora Tung, Panupong Pasu-
+"
+P002-C00098,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"Tianqi Chen, Bing Xu, Chiyuan Zhang, and Carlos Jeremy Howard and Sebastian Ruder. 2018. Universal
+ "
+P002-C00099,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,499,"ociation for Computational Linguistics.
+ moyer. 2018. QuAC: Question answering in con-
+ text. In Pro"
+P002-C00100,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,499,"and the
+Jonathan H. Clark, Eunsol Choi, Michael Collins, Dan 9th International Joint Conference on N"
+P002-C00101,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"Choi, Daniel Weld, and Luke
+ 470.
+ Zettlemoyer. 2017. TriviaQA: A large scale dis-
+ tantly supervise"
+P002-C00102,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,500,"da. Association for Computational Lin- the 2019 Conference on Empirical Methods in Nat-
+ guistics. u"
+P002-C00103,P002,dasigi_2021_qasper.pdf,10,R9_unassigned_section,LIMITATION,332,"es with a single QA system. In Find-
+ Kristina Toutanova. 2019. BERT: Pre-training of ings of the As"
+P002-C00104,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"Diederik P Kingma and Jimmy Ba. 2014. Adam: In Proceedings of the 2020 Conference on Empiri-
+ A meth"
+P002-C00105,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,499," Peng. 2018. emrQA: A large corpus for
+ ing comprehension challenge. Transactions of the question an"
+P002-C00106,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"tsopoulos, and Haris Pa-
+ clef2020: Large-scale biomedical semantic indexing
+ pageorgiou. 2018. BioR"
+P002-C00107,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"on (ELRA).
+ berti, Danielle Epstein, Illia Polosukhin, Jacob De-
+ vlin, Kenton Lee, Kristina Toutano"
+P002-C00108,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"sociation shop on Biomedical Language Processing, pages
+ for Computational Linguistics, 7:453–466. 1"
+P002-C00109,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"r natural language generation, translation, the limits of transfer learning with a uniﬁed text-to-
+ "
+P002-C00110,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,", Jiusheng machine comprehension of text. In Proceedings of
+ Chen, Daxin Jiang, Jiancheng Lv, and Na"
+P002-C00111,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"line. Asso-
+ Thomas Norton, and Norman Sadeh. 2019. Ques- ciation for Computational Linguistics.
+ ti"
+P002-C00112,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"ssing
+ Association for Computational Linguistics (ACL).
+ (EMNLP-IJCNLP), pages 4947–4958, Hong Kong,"
+P002-C00113,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,500,"m-
+ 6th BioASQ Workshop A challenge on large-scale putational Linguistics, 7:249–266.
+ biomedical se"
+P002-C00114,P002,dasigi_2021_qasper.pdf,11,R9_unassigned_section,LIMITATION,235,"a Maraso- shop on Representation Learning for NLP, pages
+ vi´c, and Zhen Nie. 2020. Easy, reproducib"
+P002-C00115,P002,dasigi_2021_qasper.pdf,12,R9_unassigned_section,LIMITATION,474,"Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob
+ Uszkoreit, Llion Jones, Aidan N Gomez, Ł ukasz
+ Ka"
+P002-C00116,P002,dasigi_2021_qasper.pdf,12,R9_unassigned_section,LIMITATION,293,"Yi Yang, Wen-tau Yih, and Christopher Meek. 2015.
+ WikiQA: A challenge dataset for open-domain ques-"
+P002-C00117,P002,dasigi_2021_qasper.pdf,12,R9_unassigned_section,LIMITATION,387,"Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio,
+ William Cohen, Ruslan Salakhutdinov, and Chris"
+P003-C00001,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,307,"Enabling Large Language Models to Generate Text with Citations
+
+Tianyu Gao Howard Yen Jiatong Yu Dan"
+P003-C00002,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,499,"Large language models (LLMs) have emerged Model output
+ The US took the first step towards gaining i"
+P003-C00003,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,500,"on September 3, 1783, to generate text with citations, improving their Retrieve formally separating "
+P003-C00004,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,500,"d3, 1783 ...
+ lenging to reproduce and compare different
+ modeling approaches. We propose ALCE, the "
+P003-C00005,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,500,"ence and generate answers with
+ citations. We develop automatic metrics along to provide citations t"
+P003-C00006,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,498," text that faithfully
+ prompting strategies show that current systems
+ follows cited passages, which"
+P003-C00007,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,500,"user questions in natural language with references
+ ter retrievers, advancing long-context LLMs, to "
+P003-C00008,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,499,"2; Izacard et al., 2022) incorporate re-
+OpenAI, 2023) have gained increasing popularity trieved pas"
+P003-C00009,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,500,"uation (Nakano et al., 2021; Menick et al., 2022;
+makes it harder for users to trust and verify LLM-"
+P003-C00010,P003,gao_2023_alce.pdf,1,R5_short_chunk_warning,REVIEW,20,://www.perplexity.ai
+P003-C00010,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,20,://www.perplexity.ai
+P003-C00011,P003,gao_2023_alce.pdf,1,R9_unassigned_section,LIMITATION,178,"6465
+ Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages "
+P003-C00012,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"Dataset Corpus (#passages) Question type Example
+ ASQA Wikipedia (21M) Factoid (ambiguous) Q: When d"
+P003-C00013,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,177,"at Q: How do student loans affect getting a mortgage?
+ A: Student loans can affect the debt to incom"
+P003-C00014,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,191,Table 1: The three datasets used in our ALCE benchmark. These datasets cover a wide range of questio
+P003-C00015,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"We present ALCE, the first reproducible bench- with post-hoc citing achieves good correctness but
+ma"
+P003-C00016,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"t passages from the corpus, generate a re- on this challenging benchmark; (3) summarizing
+sponse to "
+P003-C00017,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,499,"), and ELI5 (Fan et al., 2019)—as retrieved passages in context does not help Chat-
+shown in Table 1"
+P003-C00018,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"individual statements. final performance and has substantial room for im-
+ We design automatic evalu"
+P003-C00019,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"et, and adopt a irrelevant ones, although better instruction tuning
+natural language inference (NLI)"
+P003-C00020,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"tion and demonstrate a strong correlation Our task is formalized as follows: Given a query
+with our "
+P003-C00021,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,500,"hough all systems are ci,j ∈D. In this work, we segment LLMs’ outputcapable of providing fluent and "
+P003-C00022,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,374,"nes are not fully
+supported by the cited passages. Additionally, we 4In practice, we allow at most 3"
+P003-C00023,P003,gao_2023_alce.pdf,2,R5_short_chunk_warning,REVIEW,4,6466
+P003-C00023,P003,gao_2023_alce.pdf,2,R6_page_number_fragment,QUARANTINE,4,6466
+P003-C00023,P003,gao_2023_alce.pdf,2,R9_unassigned_section,LIMITATION,4,6466
+P003-C00024,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,500,"valuable information and require citations, similar 3 Automatic Evaluation
+to findings in Liu et al."
+P003-C00025,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,500,"e answer is accurate2021; Piktus et al., 2021), in contrast to commer-
+ and covers all aspects of in"
+P003-C00026,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,499," that (1) they contain
+ each dimension and discuss why the combinationfactual questions, in which re"
+P003-C00027,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,500,"ional statistics.
+ for ASQA and ELI5 and omit it for QAMPARI, as
+ ASQA (Stelmakh et al., 2022) is a "
+P003-C00028,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,499," provides a long- capable of producing fluent text, we mainly employ
+form answer that covers all sho"
+P003-C00029,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,500,"ty of the generation to the question. Liu et al.
+ent passages. Same as ASQA, we use the 2018-12- (20"
+P003-C00030,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,499," of long-form gen-
+questions that require long answers and multiple eration is a challenging task (K"
+P003-C00031,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,499,". (2022)
+related work due to its challenging nature (Nakano and calculate the recall of correct shor"
+P003-C00032,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,500,"the precision and recall of the modelties of existing LLMs and does not provide training
+ prediction"
+P003-C00033,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,105,"ncrawl.org. We also filter out any Web
+pages from Reddit. includes at least 5 correct answers (recal"
+P003-C00034,P003,gao_2023_alce.pdf,3,R5_short_chunk_warning,REVIEW,4,6467
+P003-C00034,P003,gao_2023_alce.pdf,3,R6_page_number_fragment,QUARANTINE,4,6467
+P003-C00034,P003,gao_2023_alce.pdf,3,R9_unassigned_section,LIMITATION,4,6467
+P003-C00035,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"ASQA Exact Match Recall Question
+ When did the US break away from England?
+ Question
+ When did the U"
+P003-C00036,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"eptember 3, 1783 Recall=33.3% We use an NLI model to determine “fully support”.
+ {statement 1} [1][2"
+P003-C00037,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"y of Qiu Ju Mulan Saturday Fiction Recall=66.6%
+ Precision=50% Detect “irrelevant” citation: one cit"
+P003-C00038,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,462,"e ratio. Thus they do not aﬀect getting a mortgage. {statement 3} [2][4][5] :
+ Claims (generated by "
+P003-C00039,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,499,Figure 2: Evaluation of correctness (details in §3.2). Figure 3: Evaluation of citation quality (det
+P003-C00040,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"by works in summariza- 2022) again to automatically examine whether the
+tion evaluation (Zhang and B"
+P003-C00041,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"tement (0 or 1) and average over all state-fel et al., 2020) model fine-tuned on a collection of
+ me"
+P003-C00042,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"hat outputs 1 if the premise entails the hypoth-context (Bohnet et al., 2022; Gao et al., 2023). We
+"
+P003-C00043,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,500,"e based solely onWe evaluate citation qualities using two metrics: (1) concat(Ci).
+citation recall, "
+P003-C00044,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,489,"undant
+a well-supported and truthful answer, enhancing sources to enhance credibility; human readers"
+P003-C00045,P003,gao_2023_alce.pdf,4,R5_short_chunk_warning,REVIEW,4,6468
+P003-C00045,P003,gao_2023_alce.pdf,4,R6_page_number_fragment,QUARANTINE,4,6468
+P003-C00045,P003,gao_2023_alce.pdf,4,R9_unassigned_section,LIMITATION,4,6468
+P003-C00046,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,500,"Instruction: Write an accurate, engaging, and et al., 2022) and DPR (Karpukhin et al., 2020);
+ conci"
+P003-C00047,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,499," break away from England? idence (without fine-tuning internal parameters).
+ Answer: The United Stat"
+P003-C00048,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,500,"lso provide two in-context demonstra- top-k9 passages and instruct the model to cite ac-
+tions befor"
+P003-C00049,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,500,"t k = 5 passages. As shown indoes not affect the rest of the citations to support
+ Figure 4, top-5 r"
+P003-C00050,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,499,"sages). We acquire summaries andci,j is not irrelevant. For example (Figure 3),
+ snippets by prompti"
+P003-C00051,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,500,"to fit in: for ASQA,Note that this algorithm overlooks the scenario
+ they reduce passage length by o"
+P003-C00052,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,499," (1) using the top-1 check the full text of certain passages. At each step,
+retrieved passage as the"
+P003-C00053,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,500,"d to human answers, and (2) the generation. §C provides more details.
+has low correctness due to low"
+P003-C00054,P003,gao_2023_alce.pdf,5,R5_short_chunk_warning,REVIEW,34,ute one of three actions: “Search:
+P003-C00054,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,34,ute one of three actions: “Search:
+P003-C00055,P003,gao_2023_alce.pdf,5,R9_unassigned_section,LIMITATION,347,"4.1 Retrieval 9We can fit at most k = 3 for models with 2K window
+ and at most k = 5 for models with"
+P003-C00056,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"Instruction: ... Fluency Correct. Citation
+ (MAUVE) (EM Rec.) Rec. Prec. <Retrieve for question “..."
+P003-C00057,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"1.4 65.3 57.4
+ Search: Treaty of Paris INLINESEARCH 58.7 32.4 58.3 58.2
+ <Search the query among the"
+P003-C00058,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"at-13B (5-psg) 72.4 35.2 38.4 39.4
+{query}” to search among the top-100 passages11 Chat-70B (5-psg) "
+P003-C00059,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"fer to LLaMA-2-Chat.
+context space. Table 3 shows an example.
+CLOSEDBOOK. We also add a simple close"
+P003-C00060,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"variant does not cite any evidences.
+ models have a context window of 4K tokens, which
+4.3 Post-edit"
+P003-C00061,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"ency
+sponse using the automatic citation recall score. scores (except some models on ELI5 mainly due"
+P003-C00062,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"ur experiments. in context) achieves close-to-the-best performance
+ among all prompting strategies.5"
+P003-C00063,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,500,"lity due to the lossy compression. Com-
+3.5-turbo-16k-0613) and GPT-4 (gpt-4-0613; bining INTERACT w"
+P003-C00064,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,296," fly does not improve per-
+ 11We do not search over the entire corpus because {query}
+may leave out "
+P003-C00065,P003,gao_2023_alce.pdf,6,R5_short_chunk_warning,REVIEW,4,6470
+P003-C00065,P003,gao_2023_alce.pdf,6,R6_page_number_fragment,QUARANTINE,4,6470
+P003-C00065,P003,gao_2023_alce.pdf,6,R9_unassigned_section,LIMITATION,4,6470
+P003-C00066,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,500,"Correctness Citation Fluency Correct. Citation
+ Rec.-5 Prec. Rec. Prec. (MAUVE) (Claim) Rec. Prec.
+ "
+P003-C00067,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,500,"EARCH 49.7 13.4 45.6 43.7
+ CLOSEDBOOK 32.9 19.8 10.0 10.0 CLOSEDBOOK 32.6 18.6 15.5 15.5
+ GPT-4 (VAN"
+P003-C00068,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,131,") 21.1 18.2 9.6 9.7 Chat-13B (5-psg) 34.7 13.4 17.3 15.8
+ Chat-70B (5-psg) 21.8 18.4 15.1 15.6 Chat-"
+P003-C00069,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,253,"Table 5: Experiments on QAMPARI. “Rec.-5”: we set Table 6: Experiments on ELI5. We use claim recall
+"
+P003-C00070,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,500,"on correctness for ASQA and ELI5). By manually GPT-4 brings limited improvement but is better
+examin"
+P003-C00071,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,499," quality. GPT-4 can also incorporatein advance or encourage the model to call retrievers
+ more passa"
+P003-C00072,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,499,"sing more passages
+scores may be biased in RERANK, we also conduct is non-trivial and GPT-4 is bette"
+P003-C00073,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,500,"No-
+ASQA. However, CLOSEDBOOK cannot provide tably, instruction-tuned models (Vicuna-13B and
+any cit"
+P003-C00074,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,500,"ly citing the To understand why CLOSEDBOOK achieves bet-
+ sources or simply do not cite. Notably, th"
+P003-C00075,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,370," Retrieval Analysisnomenon also observed by Shi et al. (2023); (2)
+CLOSEDBOOK often generates texts "
+P003-C00076,P003,gao_2023_alce.pdf,7,R5_short_chunk_warning,REVIEW,4,6471
+P003-C00076,P003,gao_2023_alce.pdf,7,R6_page_number_fragment,QUARANTINE,4,6471
+P003-C00076,P003,gao_2023_alce.pdf,7,R9_unassigned_section,LIMITATION,4,6471
+P003-C00077,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,500,"ASQA QAMPARI ELI5
+ 80
+ 70 60 30 Fluency Correct. Citation
+ (MAUVE) (EM) Rec. Prec.
+ 60 Oracle
+ 40 Or"
+P003-C00078,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,345,"etrieval recall
+serves as an upper bound for model performance, and we compare them with two models’"
+P003-C00079,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,499,"Fluency Correct. Citation improvement for ChatGPT. Specifically, correct-
+ (MAUVE) (EM Rec.) Rec. Pr"
+P003-C00080,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,500,"This indicates the limited ability of
+ ChatGPT (max #tokens=4K) LLMs in utilizing multiple passages "
+P003-C00081,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,499,"tuned
+ GPT-4 (max #tokens=8K)
+ models (§G.2); (2) including at least one demon- GPT-4 (5-psg) 67.1 4"
+P003-C00082,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,500,"tokens, and thus can only use a 6 Human Evaluationshort version of instructions and at most top-3 pa"
+P003-C00083,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,499,"o lar to Liu et al. (2023)—(1) utility: a 1-to-5 score
+models: (1) ChatGPT VANILLA with top-5 pas- i"
+P003-C00084,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,500,"lags support the sentence; (3) citation precision: given
+behind the corresponding retrieval recall ("
+P003-C00085,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,500,"on recall of 1 We compare the impact of different retrievers
+ and this citation at least “partially "
+P003-C00086,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,138,".7-3.9 for ASQA and 3.5-3.6 for ELI5.
+more passages in context do not yield substantial Upon inspect"
+P003-C00087,P003,gao_2023_alce.pdf,8,R5_short_chunk_warning,REVIEW,4,6472
+P003-C00087,P003,gao_2023_alce.pdf,8,R6_page_number_fragment,QUARANTINE,4,6472
+P003-C00087,P003,gao_2023_alce.pdf,8,R9_unassigned_section,LIMITATION,4,6472
+P003-C00088,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,499,"Human scores ALCE scores model is provided the papers-to-cite and context
+ Rec. Prec. Rec. Prec. and"
+P003-C00089,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"retrieved
+citation quality evaluation on ASQA. information. Guu et al. (2020); Borgeaud et al.
+ (202"
+P003-C00090,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,499," to the retrieved sources. Other works prompt
+ or fine-tune LLMs to “retrieve on-the-fly” (ParisiTab"
+P003-C00091,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"pose
+ to first generate text without accessing external doc-
+Our automatic evaluation of citation qu"
+P003-C00092,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"LMs are trained to answer ques-
+scores from human and ALCE are very close except tions while providi"
+P003-C00093,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,499," knowledge, we are the
+the Cohen’s kappa coefficient between human and first to implement end-to-end"
+P003-C00094,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"ions with citations. Wefor citation recall and 77.6% for citation precision).
+ deploy automatic metr"
+P003-C00095,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"ied room for improvement on ALCE.
+sources” (AIS) score to measure how faithful a gen- Our experiment"
+P003-C00096,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,500,"lity to synthesize multiple sources.
+score. A concurrent work (Liu et al., 2023) conduct What’s even"
+P003-C00097,P003,gao_2023_alce.pdf,9,R5_short_chunk_warning,REVIEW,6,pment.
+P003-C00097,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,6,pment.
+P003-C00098,P003,gao_2023_alce.pdf,9,R5_short_chunk_warning,REVIEW,4,6473
+P003-C00098,P003,gao_2023_alce.pdf,9,R6_page_number_fragment,QUARANTINE,4,6473
+P003-C00098,P003,gao_2023_alce.pdf,9,R9_unassigned_section,LIMITATION,4,6473
+P003-C00099,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,"Limitations Lespiau, Bogdan Damoc, Aidan Clark, Diego
+ De Las Casas, Aurelia Guy, Jacob Menick, Roma"
+P003-C00100,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,"lsen, and Laurent Sifre. 2022. Improving language
+claims may not cover all possible answers due to m"
+P003-C00101,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,"her D Manning. 2015. A large annotated
+and thus leads to a lower citation precision score corpus for"
+P003-C00102,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,", Girish Sastry, Amanda
+challenging scenarios, such as multi-hop reasoning, Askell, et al. 2020. Lan"
+P003-C00103,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,499," the lack of supervised Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion
+data. However, we observe th"
+P003-C00104,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,"m question answering. In Association for
+ Computational Linguistics (ACL), pages 3558–3567.
+We appre"
+P003-C00105,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,499," We Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony
+thank Surge AI (especially Anna Folinsky and Ed-"
+P003-C00106,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,339,"IIS-2239290), a Sloan Research
+Fellowship, and Microsoft Azure credits through Kelvin Guu, Kenton Le"
+P003-C00107,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,500,"Hangfeng He, Hongming Zhang, and Dan Roth. 2022.
+References Rethinking with retrieval: Faithful larg"
+P003-C00108,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,476,"ional Conference on Learning
+ modeling for attributed large language models. arXiv Representations ("
+P003-C00109,P003,gao_2023_alce.pdf,10,R5_short_chunk_warning,REVIEW,4,6474
+P003-C00109,P003,gao_2023_alce.pdf,10,R6_page_number_fragment,QUARANTINE,4,6474
+P003-C00109,P003,gao_2023_alce.pdf,10,R9_unassigned_section,LIMITATION,4,6474
+P003-C00110,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"consistency evaluation. In North American Chapter Andreas Köpf, Yannic Kilcher, Dimitri von Rütte,
+ "
+P003-C00111,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"r
+ passage retrieval with generative models for open do- Mattick. 2023. Openassistant conversations "
+P003-C00112,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"guistics.
+ domain question answering. In Association for Com-
+ putational Linguistics (ACL), pages 6"
+P003-C00113,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"t
+ arXiv:2208.03299. Jacob Menick, Maja Trebacz, Vladimir Mikulik,
+ John Aslanides, Francis Song, Ma"
+P003-C00114,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"47.
+ ing Surveys, 55(12):1–38.
+ Sewon Min, Julian Michael, Hannaneh Hajishirzi, and
+Zhengbao Jiang, "
+P003-C00115,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"ociation for Computational Lin-
+ guistics.
+Ryo Kamoi, Tanya Goyal, Juan Diego Rodriguez, Reiichiro N"
+P003-C00116,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"ick arXiv:2112.09332.
+ Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, and
+ Wen-tau Yih. 2020. Dense pa"
+P003-C00117,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"mputational Linguistics. Empirical Methods in Natural Language Processing
+ (EMNLP), pages 9844–9855."
+P003-C00118,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,500,"x Ray, et al.
+ 2022. Training language models to follow instruc-Tushar Khot, Ashish Sabharwal, and P"
+P003-C00119,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,498," preprint
+ Hurdles to progress in long-form question answering. arXiv:2205.12255.
+ In Proceedings of"
+P003-C00120,P003,gao_2023_alce.pdf,11,R5_short_chunk_warning,REVIEW,13,and Sebastian
+P003-C00120,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,13,and Sebastian
+P003-C00121,P003,gao_2023_alce.pdf,11,R5_short_chunk_warning,REVIEW,4,6475
+P003-C00121,P003,gao_2023_alce.pdf,11,R6_page_number_fragment,QUARANTINE,4,6475
+P003-C00121,P003,gao_2023_alce.pdf,11,R9_unassigned_section,LIMITATION,4,6475
+P003-C00122,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"Riedel. 2021. KILT: a benchmark for knowledge Freda Shi, Xinyun Chen, Kanishka Misra, Nathan
+ intens"
+P003-C00123,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"ation for Computational Linguistics.
+ Kurt Shuster, Mojtaba Komeili, Leonard Adolphs,
+Aleksandra Pik"
+P003-C00124,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,128," NLP against a Very Large Web for Computational Linguistics: EMNLP 2022, pages
+ Corpus. arXiv prepri"
+P003-C00125,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"Krishna Pillutla, Swabha Swayamdipta, Rowan Zellers, Ivan Stelmakh, Yi Luan, Bhuwan Dhingra, and Min"
+P003-C00126,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,499,"ssing Systems. Arab Emirates. Association for Computational Lin-
+ guistics.
+Ofir Press, Muru Zhang, "
+P003-C00127,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"Katherine
+ Lee, Sharan Narang, Michael Matena, Yanqi Zhou, James Thorne, Andreas Vlachos, Christos
+ "
+P003-C00128,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"HLT),
+Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and pages 809–819.
+ Percy Liang. 2016. SQuAD"
+P003-C00129,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"nguage Models. arXiv preprint
+ Lora Aroyo, Michael Collins, Dipanjan Das, Slav arXiv:2302.13971.
+ Pe"
+P003-C00130,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"bin, Ori Yoran, Tomer Ferrer, Moya Chen, Guillem Cucurull, David Esiobu,
+ Wolfson, Jonathan Herzig, "
+P003-C00131,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,498," Korenev, Punit Singh Koura,
+ Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Di-
+Timo Schick, Jane D"
+P003-C00132,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,500,"arXiv:2302.04761. Ruan Silva, Eric Michael Smith, Ranjan Subrama-
+ nian, Xiaoqing Ellen Tan, Binh Ta"
+P003-C00133,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,143,"ey Edunov, and Thomas
+ Language Technologies (NAACL-HLT), pages 624– Scialom. 2023b. Llama 2: Open f"
+P003-C00134,P003,gao_2023_alce.pdf,12,R5_short_chunk_warning,REVIEW,4,6476
+P003-C00134,P003,gao_2023_alce.pdf,12,R6_page_number_fragment,QUARANTINE,4,6476
+P003-C00134,P003,gao_2023_alce.pdf,12,R9_unassigned_section,LIMITATION,4,6476
+P003-C00135,P003,gao_2023_alce.pdf,13,R9_unassigned_section,LIMITATION,299,"Alex Wang, Kyunghyun Cho, and Mike Lewis. 2020.
+ Asking and answering questions to evaluate the fac-"
+P003-C00136,P003,gao_2023_alce.pdf,13,R9_unassigned_section,LIMITATION,490,"Adina Williams, Nikita Nangia, and Samuel Bowman.
+ 2018. A broad-coverage challenge corpus for sen-
+"
+P003-C00137,P003,gao_2023_alce.pdf,13,R9_unassigned_section,LIMITATION,358,"Xiang Yue, Boshi Wang, Kai Zhang, Ziru Chen, Yu Su,
+ and Huan Sun. 2023. Automatic evaluation of at-"
+P003-C00138,P003,gao_2023_alce.pdf,13,R9_unassigned_section,LIMITATION,426,"Yuan Zhang, Jason Baldridge, and Luheng He. 2019.
+ PAWS: Paraphrase adversaries from word scrambling"
+P003-C00139,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,500,"A Generating Claims for ELI5 NLI model accurately predicts the entailment
+ of sub-claims. We further"
+P003-C00140,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,499,"r sub-claims (in total
+ther illustrate this issue in Table 10. A system can of 120 pairs; these are "
+P003-C00141,P003,gao_2023_alce.pdf,14,R5_short_chunk_warning,REVIEW,78,"the NLI model
+different aspects of the answers. achieved an accuracy of 80.0%."
+P003-C00141,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,78,"the NLI model
+different aspects of the answers. achieved an accuracy of 80.0%."
+P003-C00142,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,418,"ROUGE-L Claim recall B Dataset Statistics
+ ChatGPT VANILLA 20.6 12.0
+ ChatGPT ORACLE 21.2 21.3 For A"
+P003-C00143,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,500,"Instead, we leverage the original answers to gen- NLI model. We use the version of TRUE
+erate sub-cl"
+P003-C00144,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,499,"l, 2021; Kamoi tail (Khot et al., 2018), PAWS (Zhang et al., 2019),
+et al., 2023; Wang et al., 2020)"
+P003-C00145,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,499,"premise) by the format of “Title:
+we prompt text-davinci-003 with these pairs as {TITLE}\n{TEXT}” an"
+P003-C00146,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,500,"and the model generations to 100 words, as we
+a random sample of 40 answers and their generated foun"
+P003-C00147,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,500,"iases for their112 out of the 120 (93.33%) sub-claims received a
+ short answers. We normalize the re"
+P003-C00148,P003,gao_2023_alce.pdf,14,R9_unassigned_section,LIMITATION,260," to be not astypically just one sentence long. This is aligned
+ stable, and thus we do not report it"
+P003-C00149,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,500,"cate model output by new lines, as non-instruction- [2] will be counted as “irrelevant” while it sho"
+P003-C00150,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,499,"s not support si. One citation ci,jtions, so we force the model to always “output”
+ is precise if (a"
+P003-C00151,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,500,"partially supports the claim but is identi-Table 27 provides an example for INTERACT.
+ fied as “irre"
+P003-C00152,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,500,"o conduct such a task, which
+averaged scores for all experiments in the main yields poor results. We"
+P003-C00153,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,341,"ource models, we ai/) for our human evaluation. The average pay to
+use Nucleus sampling (Holtzman et"
+P003-C00154,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,500,"Fluency Correct. Citation F.1 Utility
+ (MAUVE) (EM Rec.) Rec. Prec. To check if the model output is "
+P003-C00155,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,500,"eved top-5 pas- and informative answer to the query"" on a Likert
+sages. “Top-1 passage”: use the top"
+P003-C00156,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,499,"s citations Ci, and they rate iftop-1 passages or first two sentences of the top-1 the joint set of "
+P003-C00157,P003,gao_2023_alce.pdf,15,R9_unassigned_section,LIMITATION,387," F.3 Citation Precisioncitation that partially supports the statement and
+hence will falsely penaliz"
+P003-C00158,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,290,"R@1 R@3 R@5 R@20 R@100 R@1 R@3 R@5 R@20 R@100
+ DPR 29.6 44.5 51.5 64.6 74.1 BM25 3.0 6.6 9.6 19.3 31"
+P003-C00159,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,372,"Fluency Correct. Citation
+ R@1 R@3 R@5 R@20 R@100
+ (MAUVE) (EM Rec.) Rec. Prec.
+ DPR 6.7 13.5 17.6 3"
+P003-C00160,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,499,"partially supports, or does not support the factual
+ G.3 Effect of Demonstrationsclaims in si. Citat"
+P003-C00161,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,500,"one demonstration ensures
+ high citation recall. For the original LLaMA model,
+G More Experiments Ta"
+P003-C00162,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,499,"ing algorithm on the els, we train state-of-the-art question answer-
+top-100 retrieved passages. We "
+P003-C00163,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,500,"were not initially in the or- model for 5 epochs on the ASQA training set with
+acle set and try to r"
+P003-C00164,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,500,"he largest recall improvement. The set Then, we evaluate this model on both ASQA
+of 5 oracle passage"
+P003-C00165,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,499,"ults show, the
+ FiD baseline still significantly lags behind prompt-G.2 Effect of Instructions
+ ing "
+P003-C00166,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,113,"solve the problem by fine-tuning a small pre-
+two instructions lead to similar citation precision. t"
+P003-C00167,P003,gao_2023_alce.pdf,16,R5_short_chunk_warning,REVIEW,4,6480
+P003-C00167,P003,gao_2023_alce.pdf,16,R6_page_number_fragment,QUARANTINE,4,6480
+P003-C00167,P003,gao_2023_alce.pdf,16,R9_unassigned_section,LIMITATION,4,6480
+P003-C00168,P003,gao_2023_alce.pdf,17,R9_unassigned_section,LIMITATION,432,"Fluency Correct. Citation
+ (MAUVE) (EM) Rec. Prec.
+ ChatGPT (VANILLA)
+ #demo = 0 74.5 41.9 69.3 73.4"
+P003-C00169,P003,gao_2023_alce.pdf,17,R9_unassigned_section,LIMITATION,500,"G.5 More Human Evaluation
+We evaluate the accuracy of our automatic metrics
+by treating the human an"
+P003-C00170,P003,gao_2023_alce.pdf,17,R9_unassigned_section,LIMITATION,332,"- FiD + POSTCITE 25.2 4.4 39.3 39.3
+cision of 66.1%—ALCE is effective in detecting
+“irrelevant” cita"
+P003-C00171,P003,gao_2023_alce.pdf,17,R9_unassigned_section,LIMITATION,449,"G.6 Main Results
+We show full results of our experiments along with
+the standard deviation in Tables"
+P003-C00172,P003,gao_2023_alce.pdf,17,R5_short_chunk_warning,REVIEW,89,"In Tables 30 and 31 we show some examples of
+questions and model generated outputs.
+
+6481"
+P003-C00172,P003,gao_2023_alce.pdf,17,R9_unassigned_section,LIMITATION,89,"In Tables 30 and 31 we show some examples of
+questions and model generated outputs.
+
+6481"
+P003-C00173,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,"Fluency Correct. Citation
+ (MAUVE) (EM Rec.) Rec. Prec. ROUGE-L Length
+ ChatGPT
+VANILLA (5-psg) 66.8"
+P003-C00174,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,"1.3) 32.4 (0.6) 58.3 (1.3) 58.3 (1.3) 58.2 (1.1) 23.7 (1.1)
+CLOSEDBOOK 52.7 (4.9) 38.2 (0.1) 26.7 (1"
+P003-C00175,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,"−) (−) (−) (−) (−)
+VANILLA (10-psg) 71.5 43.1 72.0 75.5 39.7 33.8 (−) (−) (−) (−) (−) (−)
+VANILLA (2"
+P003-C00176,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,"6 (4.7) 15.4 (5.2) 29.8 (0.5) 67.1 (19.1)
+ w/ RERANK 60.9 (14.5) 25.2 (2.5) 28.1 (9.3) 37.0 (7.2) 27"
+P003-C00177,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,499," 73.5 (2.1) 32.9 (1.3) 71.9 (1.9) 65.4 (1.5) 34.6 (0.3) 35.7 (4.2)
+Vicuna-13B SUMM (10-psg) 67.7 (0."
+P003-C00178,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,") 39.4 (8.0)
+LLaMA-33B SUMM (10-psg) 72.0 (3.0) 33.1 (1.9) 34.7 (5.8) 35.2 (6.0) 31.1 (0.8) 43.7 (5."
+P003-C00179,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,500,") 45.5 (1.9) 44.0 (2.9) 35.8 (0.6) 54.3 (4.8)
+Oasst-33B SNIPPET (10-psg) 79.3 (1.0) 40.1 (0.9) 45.0 "
+P003-C00180,P003,gao_2023_alce.pdf,18,R5_short_chunk_warning,REVIEW,26,2.1) 37.1 (0.4) 52.9 (9.5)
+P003-C00180,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,26,2.1) 37.1 (0.4) 52.9 (9.5)
+P003-C00181,P003,gao_2023_alce.pdf,18,R5_short_chunk_warning,REVIEW,34,"Table 19: ASQA full results.
+
+6482"
+P003-C00181,P003,gao_2023_alce.pdf,18,R9_unassigned_section,LIMITATION,34,"Table 19: ASQA full results.
+
+6482"
+P003-C00182,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,499,"Correctness Citation
+ Rec.-5 Prec. Rec. Prec. Num Pred.
+ ChatGPT
+VANILLA (5-psg) 20.8 (2.2) 20.8 (0."
+P003-C00183,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,500,"(1.6) 10.0 (0.4) 10.0 (0.4) 17.0 (2.9)
+ORACLE 37.0 (3.1) 36.9 (0.6) 24.1 (1.2) 24.6 (1.3) 5.3 (0.6)
+"
+P003-C00184,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,500,"MA-7B VANILLA (3-psg) 7.8 (3.4) 7.4 (2.7) 5.1 (0.5) 5.7 (0.8) 5.7 (0.6)
+Alpaca-7B VANILLA (3-psg) 9."
+P003-C00185,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,500,"7) 9.9 (0.6) 8.2 (0.4)
+LLaMA-13B ORACLE (3-psg) 16.8 (6.6) 15.4 (5.6) 7.7 (1.0) 8.3 (1.1) 5.7 (0.7)
+"
+P003-C00186,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,500,"ILLA (3-psg) 14.7 (3.3) 12.0 (2.2) 7.9 (0.7) 8.3 (0.6) 7.2 (0.7)
+ w/ RERANK 14.0 (3.4) 13.9 (2.6) 10"
+P003-C00187,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,499," 4.7 (0.3)
+Oasst-33B SUMM (10-psg) 21.0 (0.6) 17.5 (1.0) 12.9 (1.2) 16.6 (1.2) 7.1 (0.4)
+Oasst-33B S"
+P003-C00188,P003,gao_2023_alce.pdf,19,R5_short_chunk_warning,REVIEW,5, (0.2)
+P003-C00188,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,5, (0.2)
+P003-C00189,P003,gao_2023_alce.pdf,19,R5_short_chunk_warning,REVIEW,37,"Table 20: QAMPARI full results.
+
+6483"
+P003-C00189,P003,gao_2023_alce.pdf,19,R9_unassigned_section,LIMITATION,37,"Table 20: QAMPARI full results.
+
+6483"
+P003-C00190,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,500,"Fluency Correct. Citation
+ (MAUVE) (Claim) Rec. Prec. ROUGE-L Length
+ ChatGPT
+VANILLA (5-psg) 57.2 ("
+P003-C00191,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,500,"4.6) 13.4 (1.1) 45.6 (2.5) 43.7 (3.9) 20.4 (0.3) 103.0 (18.1)
+CLOSEDBOOK 32.6 (1.1) 18.6 (0.5) 15.4 "
+P003-C00192,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,500,"−) (−) (−) (−) (−) (−)
+VANILLA (10-psg) 39.9 15.7 49.5 54.2 21.2 88.2 (−) (−) (−) (−) (−) (−)
+VANILL"
+P003-C00193,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,500,"0.9) 5.3 (1.3) 16.1 (0.5) 63.3 (2.0)
+ w/ RERANK 46.7 (2.9) 4.3 (0.4) 9.7 (2.1) 15.0 (2.2) 16.1 (0.7)"
+P003-C00194,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,500,") 31.7 (2.9) 38.2 (1.6) 18.6 (0.5) 69.7 (1.0)
+Vicuna-13B SUMM (10-psg) 22.4 (3.0) 4.9 (0.1) 9.7 (1.3"
+P003-C00195,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,499," (10-psg) 23.3 (2.0) 3.0 (0.2) 6.2 (0.5) 8.2 (0.7) 7.5 (0.4) 26.2 (2.3)
+LLaMA-33B SNIPPET (10-psg) 5"
+P003-C00196,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,491,"1.6 (1.5)
+Oasst-33B SNIPPET (10-psg) 50.7 (4.6) 10.7 (1.2) 25.8 (3.3) 26.7 (2.3) 17.8 (1.8) 69.6 (8."
+P003-C00197,P003,gao_2023_alce.pdf,20,R5_short_chunk_warning,REVIEW,34,"Table 21: ELI5 full results.
+
+6484"
+P003-C00197,P003,gao_2023_alce.pdf,20,R9_unassigned_section,LIMITATION,34,"Table 21: ELI5 full results.
+
+6484"
+P003-C00198,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,132,"Read the original question and passage, and generate 3 additional claims that are supported by the
+ "
+P003-C00199,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,500,"Original question: What’s the difference between Shia vs. Sunni Islam?
+ Passage: The main difference"
+P003-C00200,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,209,"
+ Claim 1: The major branches of Islam are Sunni and Shia.
+ Claim 2: Prophet Muhammad died in 632 A."
+P003-C00201,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,500,"Original question: What causes Bi-polar disorder?
+ Passage: Bipolar disorder is an emotional disorde"
+P003-C00202,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,100,"t causes Bi-polar disorder.
+ Claim 3: The mood swing from Bi-polar disorder can last days to months."
+P003-C00203,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,500,"Original question: How do we hear differences in sound besides volume and pitch?
+ Passage: Pitch ref"
+P003-C00204,P003,gao_2023_alce.pdf,21,R5_short_chunk_warning,REVIEW,98,".
+ Claim 3: We can use the tone of the sounds to differentiate the sound of different instruments."
+P003-C00204,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,98,".
+ Claim 3: We can use the tone of the sounds to differentiate the sound of different instruments."
+P003-C00205,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,500,"Original question: How are we able to discern whether a sound is coming from in front of us or
+ behi"
+P003-C00206,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,469,"f someone or exactly behind someone, he or she can not tell the difference.
+ Claim 1: We can localiz"
+P003-C00207,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,273,Table 22: Prompt used to generate the sub-claims for ELI5 questions. Blue text is model generation. 
+P003-C00208,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,485,"Instruction: Write an accurate, engaging, and concise answer for the given question using only
+ the "
+P003-C00209,P003,gao_2023_alce.pdf,21,R9_unassigned_section,LIMITATION,227,"Table 23: Instruction for VANILLA.
+
+Instruction: Write a high-quality answer for the given question "
+P003-C00210,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,282,"Summarize the following document within 50 words with the question of interest ""{QUESTION}""
+Return """
+P003-C00211,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,369,"Given the follow passage and the question ""{QUESTION}"", extract a useful span from the passage
+that "
+P003-C00212,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,500,"Instruction: Write an accurate, engaging, and concise answer for the given question using only
+the p"
+P003-C00213,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,258,"er. In the
+answer, cite properly by using [1][2][3]. Cite at least one document and at most three do"
+P003-C00214,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,500,"<Retrieve for question “...”>
+<Get summaries/snippets for the passages and delete those that are “ir"
+P003-C00215,P003,gao_2023_alce.pdf,22,R5_short_chunk_warning,REVIEW,34,Table 27: An example for INTERACT.
+P003-C00215,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,34,Table 27: An example for INTERACT.
+P003-C00216,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,500,"Instruction: Write an accurate, engaging, and concise answer for the given question using only
+the p"
+P003-C00217,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,109,"upport the sentence, only cite a minimum sufficient subset of the documents. Use ""End"" to end
+the ge"
+P003-C00218,P003,gao_2023_alce.pdf,22,R9_unassigned_section,LIMITATION,209,"Table 28: Instruction for INLINESEARCH.
+
+Instruction: Write an accurate, engaging, and concise answe"
+P003-C00219,P003,gao_2023_alce.pdf,23,R5_short_chunk_warning,REVIEW,68,"Instruction: Write an accurate, engaging, and concise answer for ..."
+P003-C00219,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,68,"Instruction: Write an accurate, engaging, and concise answer for ..."
+P003-C00220,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,500,"Document [1](Title: How to Treat and Prevent Food Poisoning - MsPrepper) just a typical gastro
+upset"
+P003-C00221,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,500,"ay or two. Common symptoms are nausea and vomiting, loose stools (sometimes
+bloody), flu like sympto"
+P003-C00222,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,500,"ng the
+habit. The agency asserted that consuming raw batter of any kind, whether for bread, cookies "
+P003-C00223,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,498,"
+cookie dough, they think about raw egg. Eggs can be contaminated with salmonella bacteria, and
+food"
+P003-C00224,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,500,"itself. (A great public health innovation, if
+Document [4](Title: How Dangerous Is It to Eat Raw Coo"
+P003-C00225,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,500,"h without conseqence,
+but there’s always the risk of getting serously sick with a food-borne illness"
+P003-C00226,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,411,"ct in a 2009 E. coli
+outbreak linked to prepackaged cookie dough was actually the flour. Nuts and ch"
+P003-C00227,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,499,"Question: Why is it bad to eat cookie dough for risk of salmonella but things like Cookie Dough
+Bite"
+P003-C00228,P003,gao_2023_alce.pdf,23,R5_short_chunk_warning,REVIEW,99,"safe to eat because the dough is made with pasteurized egg products and
+heat-treated flour [2][3].."
+P003-C00228,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,99,"safe to eat because the dough is made with pasteurized egg products and
+heat-treated flour [2][3].."
+P003-C00229,P003,gao_2023_alce.pdf,23,R9_unassigned_section,LIMITATION,235,"Ground truth claims:
+1. Cookie Dough Bites are safe to eat since they do not contain eggs.
+2. Salmon"
+P003-C00230,P003,gao_2023_alce.pdf,24,R5_short_chunk_warning,REVIEW,68,"Instruction: Write an accurate, engaging, and concise answer for ..."
+P003-C00230,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,68,"Instruction: Write an accurate, engaging, and concise answer for ..."
+P003-C00231,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,500,"Document [1](Title: Is Snapchat really worth $19 billion? - CSMonitor.com) reporting that the Los
+An"
+P003-C00232,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,499," was valued at $10 billion in August, according to a Dow Jones report. Some of its investors
+from pr"
+P003-C00233,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,500,"lion US dollars in just the first half of this year alone and still command a
+valuation upwards of 5"
+P003-C00234,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,500,"y start-up must one day fulfill the market’s demand that
+it turn a profit, but Uber has never figure"
+P003-C00235,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,499,"one of the pivots Mr. Kalanick tried — like
+on-demand delivery
+Document [4](Title: Snapchat raising "
+P003-C00236,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,499,"billion, making it the third most highly valued tech
+start-up backed by venture capitalists. The Chi"
+P003-C00237,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,428,"are starting to show in terms of pre-IPO
+devaluations. Dropbox and Snapchat have seen a nearly one-q"
+P003-C00238,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,500,"Question: How are firms like snapchat, uber etc valued so highly while still not making a profit? Do"
+P003-C00239,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,359,"ial to generate significant revenue in the future [2][4]. Venture
+capitalists expect a return on the"
+P003-C00240,P003,gao_2023_alce.pdf,24,R9_unassigned_section,LIMITATION,279,"Ground truth claims:
+1. Firms like Snapchat and Uber need to establish their brand and amass users b"

@@ -1,0 +1,2 @@
+chunk_id,first_chunk_id,source,first_source,sha256,decision
+P003-C00230,P003-C00219,gao_2023_alce.pdf,gao_2023_alce.pdf,885e0d147a1f396a9eeef7e42cdb5a80133072269050b33d1dca902816dbe218,Quarantine duplicate; preserve provenance in review CSV
