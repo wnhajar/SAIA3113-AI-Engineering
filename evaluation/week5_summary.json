@@ -1,0 +1,111 @@
+{
+  "summary": [
+    {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "correct": 9,
+      "successful_call_accuracy": 0.9,
+      "success_per_planned": 0.9,
+      "median_latency_seconds": 0.1653,
+      "cost_tco": "N.V. \u2014 local compute usage/rate not priced",
+      "per_class": {
+        "SUPPORTED": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "CONTRADICTED": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 2
+        },
+        "INSUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 4
+        }
+      }
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "planned": 10,
+      "attempted": 10,
+      "completed": 10,
+      "scored": 10,
+      "errors": 0,
+      "correct": 6,
+      "successful_call_accuracy": 0.6,
+      "success_per_planned": 0.6,
+      "median_latency_seconds": 0.18025000000000002,
+      "cost_tco": "N.V. \u2014 local compute usage/rate not priced",
+      "per_class": {
+        "SUPPORTED": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1": 0.5714285714285714,
+          "support": 4
+        },
+        "CONTRADICTED": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1": 0.7272727272727273,
+          "support": 4
+        }
+      }
+    }
+  ],
+  "model_access": [
+    {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "sha": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "card_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+      "verified_at_utc": "2026-12-24T08:48:44.628941+00:00",
+      "access_check": "OK",
+      "licence_metadata": "apache-2.0"
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "sha": "31b70e2e869a7173562077fd711b654946d38674",
+      "card_url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "verified_at_utc": "2026-12-24T08:48:44.677624+00:00",
+      "access_check": "OK",
+      "licence_metadata": "apache-2.0"
+    }
+  ],
+  "runs": [
+    {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "start_utc": "2026-12-24T08:48:46.236766+00:00",
+      "temperature": "greedy",
+      "max_new_tokens": 24,
+      "device": "cuda",
+      "transformers_version": "5.27.1",
+      "status": "MODEL_LOADED",
+      "end_utc": "2026-12-24T08:50:01.199985+00:00"
+    },
+    {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "start_utc": "2026-12-24T08:50:01.531018+00:00",
+      "temperature": "greedy",
+      "max_new_tokens": 24,
+      "device": "cuda",
+      "transformers_version": "5.27.1",
+      "status": "MODEL_LOADED",
+      "end_utc": "2026-12-24T08:50:52.065054+00:00"
+    }
+  ],
+  "evaluation_type": "synthetic claim evidence label classification, NOT full PaperVerify RAG"
+}
