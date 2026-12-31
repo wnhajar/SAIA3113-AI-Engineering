@@ -1,0 +1,4 @@
+test_id,category,expected_top_chunk,actual_top_chunk,pass,top_score
+R01,normal,D01-C01,D01-C01,1,0.686104
+R02,normal,D02-C01,D02-C01,1,0.844232
+R03,no_hit,,,1,
