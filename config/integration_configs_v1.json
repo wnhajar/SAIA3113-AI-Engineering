@@ -1,0 +1,35 @@
+[
+  {
+    "id": "V1",
+    "version": "1.0",
+    "prompt_file": "prompts/v1_basic.txt",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 90
+    },
+    "policy_version": "context-v1"
+  },
+  {
+    "id": "V2",
+    "version": "1.0",
+    "prompt_file": "prompts/v2_explicit.txt",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 90
+    },
+    "policy_version": "context-v1"
+  },
+  {
+    "id": "V3",
+    "version": "1.0",
+    "prompt_file": "prompts/v3_decomposed.txt",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 90
+    },
+    "policy_version": "context-v1"
+  }
+]

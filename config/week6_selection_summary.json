@@ -1,0 +1,27 @@
+{
+  "configs": [
+    {
+      "id": "V1",
+      "correct": 7,
+      "planned": 10,
+      "errors": 0,
+      "median_service_seconds": 4.057036712999974
+    },
+    {
+      "id": "V2",
+      "correct": 9,
+      "planned": 10,
+      "errors": 0,
+      "median_service_seconds": 1.6896094090000133
+    },
+    {
+      "id": "V3",
+      "correct": 9,
+      "planned": 10,
+      "errors": 0,
+      "median_service_seconds": 1.8123835600000007
+    }
+  ],
+  "promoted_config": "V2",
+  "selection_rule": "at least 8/10 with no errors, highest task success then median service latency; development only"
+}

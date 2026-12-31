@@ -1,0 +1,31 @@
+{
+  "bundle_id": "paperverify-week6-v1",
+  "version": "1.0",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_access": "Hugging Face Transformers local Colab runtime",
+  "model_revision": "Check Week 5 MSDR/model download metadata; runtime revision captured below if accessible",
+  "promoted_config": "V2",
+  "config_file": "config/integration_configs_v1.json",
+  "service": "src/ai_service.py",
+  "schema": "label/reason JSON v1",
+  "input_policy": "context-v1",
+  "topic4_gate": "GO WITH CONDITIONS",
+  "evaluation_spec": "evaluation/week5_private_eval.json",
+  "prepared_corpus": "Not sent to model for Week 6 synthetic static-context tests",
+  "created_utc": "2026-12-25T02:34:26.533427+00:00",
+  "reason": "Topic 6 controlled integration and synthetic service testing",
+  "runtime": {
+    "python": "3.13.18",
+    "transformers": "4.57.6",
+    "torch": "2.14.1+cu130",
+    "device": "cuda"
+  },
+  "file_sha256": {
+    "src/ai_service.py": "5cbdc0fc4045f4f489869839c2708a7d1f40d30410bd5c79e33228275bd33386",
+    "evaluation/week5_private_eval.json": "e682c5f680a59c17504c070c3e7559dba3d1effb3fd3c9c6cb382c90a9154f10",
+    "config/integration_configs_v1.json": "a2c0bbeb7ee84ff461e319726df805d15befc846bbb93dfac0545e2a3562cc1b",
+    "prompts/v1_basic.txt": "5728f95245c7493f755b76d54ce4bccd226003297c9fbc8106d1293161ab0be1",
+    "prompts/v2_explicit.txt": "0e0c00275284367d1b179b1c5508053947d674fac83a7cb785116043cfc6c361",
+    "prompts/v3_decomposed.txt": "1e9961e4f438595d96622ecf79e87934ed394e7daf02169908a4c095317a06a7"
+  }
+}
