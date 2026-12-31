@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "created_utc": "2026-12-31T03:10:09.766108+00:00",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "topic6_promoted_config": "V2",
+  "week7_retrieval_config": "config/week7_retrieval_config.json",
+  "v1_service": "src/ai_service.py",
+  "v2_service": "src/ai_service_v2.py",
+  "retriever": "src/retrieval.py",
+  "scope": "controlled synthetic local evidence for initial testing",
+  "limitation": "V1-V2 10-case regression uses provided evidence; separate dev tests assess retrieval",
+  "topic4_gate": "GO WITH CONDITIONS",
+  "evaluation_results": "evaluation/week7_v2_results.csv",
+  "security_results": "evaluation/week7_security_regression.csv",
+  "focused_results": "evaluation/week7_enhancement_checks.csv"
+}

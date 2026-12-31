@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "retrieval_engine": "TF-IDF word 1\u20132 grams (deliberate lightweight baseline, not FAISS)",
+  "retrieval_mode": "opt-in",
+  "top_k": 3,
+  "verification_uses": "top-1 evidence passage",
+  "min_score": 0.05,
+  "default_corpus": "evaluation/week7_synthetic_development_corpus.jsonl",
+  "approved_document_ids": [
+    "D01",
+    "D02"
+  ],
+  "privacy": "local only; never upload raw research-paper corpus until rights confirmed",
+  "preserve_week6_v1": true
+}
